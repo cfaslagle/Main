@@ -3,3 +3,9 @@ signal-desktop-win-x64-*.exe
 signal-extracted/
 signal-app/
 signal-source/
+
+# Runtime artifacts
+signal_archive.sqlite
+signal_export/
+__pycache__/
+*.pyc

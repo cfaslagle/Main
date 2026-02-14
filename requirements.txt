@@ -1,0 +1,15 @@
+# Signal Desktop Monitoring Tool - Dependencies
+#
+# Core (no external dependencies needed for basic operation):
+#   - Python 3.10+ standard library only
+#
+# For direct SQLCipher database access (recommended):
+#   pip install pysqlcipher3
+#
+# Alternative: install the sqlcipher CLI tool:
+#   Linux:   apt install sqlcipher
+#   macOS:   brew install sqlcipher
+#   Windows: choco install sqlcipher
+#
+# Optional: for Windows DPAPI key decryption on non-Windows systems:
+#   pip install pywin32  (Windows only, usually pre-installed)
