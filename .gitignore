@@ -1,0 +1,5 @@
+# Signal Desktop binary artifacts (working files, not for version control)
+signal-desktop-win-x64-*.exe
+signal-extracted/
+signal-app/
+signal-source/
